@@ -1,0 +1,9 @@
+{
+  "name": "fin3000",
+  "version": "1.6.2",
+  "mcpServers": {
+    "fin3000": {
+      "httpUrl": "https://api.fin3000.com/mcp"
+    }
+  }
+}
