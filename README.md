@@ -1,6 +1,19 @@
 # Fin3000 für Gemini CLI
 
-Rechnungen schreiben und Buchhaltung erledigen – für Selbstständige und Unternehmen jeder Größe in Deutschland. Mit Fin3000 buchst du in der Gemini CLI nach dem DATEV-Kontenrahmen SKR03 oder SKR04, gleichst Zahlungen ab und erstellst den DATEV-Export.
+**Fin3000 – die AI-First-Buchhaltungslösung aus Deutschland.**
+
+**Buchhaltung selber machen lassen.**
+
+Für Selbstständige und Unternehmen jeder Größe.
+
+Verbinde die Gemini CLI per MCP mit Fin3000 und gib deinem KI-Agenten einen Auftrag.
+
+> Mach meine Buchhaltung für November. Zeig mir, welche Belege noch fehlen.
+
+Dein KI-Agent ordnet Belege zu, gleicht Zahlungen ab und bucht nach DATEV
+mit dem Kontenrahmen SKR03 oder SKR04. Er kann Rechnungen schreiben und
+deine Umsatzsteuer-Voranmeldung für den ELSTER-Versand vorbereiten.
+Du legst fest, was er tun darf. Die Meldung sendest du selbst in Fin3000 ab.
 
 Version 1.6.2 · [Einrichtung](https://fin3000.com/hilfe/ki-assistent-mit-mcp-verbinden/) · [Berechtigungen](https://app.fin3000.com/features#mcp) · [Datenschutz](https://fin3000.com/datenschutz/)
 
