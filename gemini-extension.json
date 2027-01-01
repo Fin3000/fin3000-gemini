@@ -1,6 +1,6 @@
 {
   "name": "fin3000",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "description": "Fin3000.com – die AI-First-Buchhaltungslösung aus Deutschland. Buchhaltung selber machen lassen. Verbinde die Gemini CLI per MCP mit Fin3000.com. Dein KI-Agent schreibt Rechnungen, ordnet Belege zu und bucht nach DATEV. Er bereitet deine Umsatzsteuer-Voranmeldung für den ELSTER-Versand vor. Für Selbstständige und Unternehmen jeder Größe.",
   "mcpServers": {
     "fin3000": {
